@@ -1,11 +1,11 @@
 # Muhammad Tanveer Abbas
 
-> Muhammad Tanveer Abbas is an AI Native Product Architect focused on B2B SaaS Development, based in Pakistan. He builds production ready SaaS products for startups and businesses in weeks using Next.js, TypeScript, Supabase, and AI. He also has experience in SEO, CRO, and digital marketing.
+> Muhammad Tanveer Abbas is an Technical Product Partner focused on B2B SaaS Development, based in Pakistan. He builds production ready SaaS products for startups and businesses in weeks using Next.js, TypeScript, Supabase, and AI. He also has experience in SEO, CRO, and digital marketing.
 
 ## Facts
 
 - Name: Muhammad Tanveer Abbas
-- Roles: AI Native Product Architect, B2B SaaS Development
+- Roles: Technical Product Partner, B2B SaaS Development
 - Location: Pakistan
 - Email: muhammadtanveerabbas.contact@gmail.com
 - Phone / WhatsApp: +92 305 3078763
@@ -21,7 +21,7 @@
 
 ## Experience
 
-- AI Native Product Architect / B2B SaaS Development (Jan 2025 to Present): building secure, scalable SaaS applications and investor ready MVPs for startups from concept to deployment
+- Technical Product Partner / B2B SaaS Development (Jan 2025 to Present): building secure, scalable SaaS applications and investor ready MVPs for startups from concept to deployment
 - Website Developer (Jan 2024 to Dec 2024): custom business websites with responsive design, performance optimization, and SEO best practices
 - SEO Specialist (Sep 2023 to Dec 2023): keyword research, on page optimization, and technical SEO to increase search rankings
 

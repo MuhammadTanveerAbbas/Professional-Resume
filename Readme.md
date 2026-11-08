@@ -1,6 +1,8 @@
 <div align="center">
 
-# Professional ⭐ Resume 📝
+<img src="assets/Fevicon.png" alt="icon" width="80" />
+
+# Professional Resume 📝
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -19,11 +21,11 @@ Perfect for showcasing your professional profile in a clean, distraction free fo
 
 ## 🚀 Features
 
-- 🎯 **Minimalist Design** clean layout highlighting your professional details  
-- 📱 **Fully Responsive** works seamlessly on desktop, tablet, and mobile  
-- ✨ **Interactive Elements** subtle JS animations for a polished feel  
-- 🌐 **Cross Browser Compatible** tested across major browsers  
-- 🧩 **Easy Customization** edit HTML and CSS to tailor your details  
+- 🎯 **Minimalist Design** clean layout highlighting your professional details
+- 📱 **Fully Responsive** works seamlessly on desktop, tablet, and mobile
+- ✨ **Interactive Elements** subtle JS animations for a polished feel
+- 🌐 **Cross Browser Compatible** tested across major browsers
+- 🧩 **Easy Customization** edit HTML and CSS to tailor your details
 
 ---
 
@@ -66,7 +68,7 @@ This project is licensed under the **MIT License**.
 
 # 👨‍💻 Muhammad Tanveer Abbas
 
-**B2B SaaS Development** • **AI Integration Expert** • **AI Native Product Architect**
+**B2B SaaS Development** • **AI Integration Expert** • **Technical Product Partner**
 
 ⚡ Specialized in Building Production Ready SaaS MVPs for founders in Weeks
 
