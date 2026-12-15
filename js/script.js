@@ -14,7 +14,6 @@ document.addEventListener("DOMContentLoaded", () => {
   );
 
   const sections = document.querySelectorAll("section[id]");
-  const navMenuLinks = document.querySelectorAll(".nav__menu a");
 
   const scrollActive = () => {
     const scrollY = window.pageYOffset;
@@ -79,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.getElementById("download-button").addEventListener("click", () => {
-    const cvUrl = "/assets/Resume.pdf";
+    const cvUrl = "assets/Resume.pdf";
 
     window.open(cvUrl, "_blank");
 

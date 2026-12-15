@@ -2,86 +2,89 @@
 
 <img src="assets/Fevicon.png" alt="icon" width="80" />
 
-# Professional Resume 📝
+# Professional Resume
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**[Live Site](https://tanveer-resume.netlify.app/)**
 
 </div>
 
 ---
 
-## 🌟 Overview
+## Overview
 
-This project is a sleek, modern digital resume built using **HTML**, **CSS**, and **JavaScript** fully responsive and crafted for clarity and elegance.
-Perfect for showcasing your professional profile in a clean, distraction free format that adapts beautifully to any device. 💼
-
----
-
-## 🚀 Features
-
-- 🎯 **Minimalist Design** clean layout highlighting your professional details
-- 📱 **Fully Responsive** works seamlessly on desktop, tablet, and mobile
-- ✨ **Interactive Elements** subtle JS animations for a polished feel
-- 🌐 **Cross Browser Compatible** tested across major browsers
-- 🧩 **Easy Customization** edit HTML and CSS to tailor your details
+A clean, responsive digital resume built with HTML, CSS, and JavaScript. Designed for clarity across all devices with dark mode support and a one-click PDF download.
 
 ---
 
-## 🖥️ How to Use
+## Features
 
-1. **Clone the repository**
+- Minimalist two-column layout
+- Fully responsive across desktop, tablet, and mobile
+- Dark / light theme toggle with localStorage persistence
+- One-click resume PDF download
+- Active nav link highlighting on scroll
+- Scroll-to-top button
+- SEO optimized with Open Graph, Twitter Card, and Schema.org markup
+
+---
+
+## Project Structure
+
+```
+Resume/
+  assets/        images and resume PDF
+  css/           styles.css
+  js/            script.js
+  meta/          og.html, llms.txt
+  index.html
+  robots.txt
+  sitemap.xml
+  Readme.md
+```
+
+---
+
+## Getting Started
+
+1. Clone the repository
+
    ```bash
    git clone https://github.com/muhammadtanveerabbas/Professional-Resume.git
-
-2. **Open the project**
-
-   ```bash
    cd Professional-Resume
    ```
 
-3. **Run locally**
-   Open the `index.html` file directly in your browser.
+2. Open `index.html` directly in your browser, or serve with any static server.
 
-4. **Customize**
-
-   * Edit your personal info inside the HTML.
-   * Adjust styles in `style.css` to match your theme.
+3. Customize your details inside `index.html` and adjust styles in `css/styles.css`.
 
 ---
 
-## 🤝 Contribution
+## Customization
 
-Contributions are welcome!
-If you have suggestions, design tweaks, or improvements open an **issue** or submit a **pull request**.
+- Personal info, experience, education, and projects are all in `index.html`
+- Colors and typography variables are at the top of `css/styles.css`
+- Replace `assets/My PFP.png` and `assets/Resume.pdf` with your own files
 
 ---
 
-## 📄 License
+## License
 
-This project is licensed under the **MIT License**.
+MIT License
 
 ---
 
 <div align="center">
 
-# 👨‍💻 Muhammad Tanveer Abbas
+**Muhammad Tanveer Abbas**
 
-**B2B SaaS Development** • **AI Integration Expert** • **Technical Product Partner**
+B2B SaaS Development - Technical Product Partner
 
-⚡ Specialized in Building Production Ready SaaS MVPs for founders in Weeks
+Next.js - TypeScript - Supabase - AI - Tailwind CSS
 
-**Next.js • TypeScript • Firebase • AI • Tailwind CSS**
-
-💼 **[View Portfolio](https://muhammadtanveerabbas.vercel.app/)**
-
----
-
-⭐ **Star this repo** if you find it inspiring!
-
-Built with ❤️ to showcase professional SaaS MVP development.
+[Portfolio](https://muhammadtanveerabbas.vercel.app/) - [LinkedIn](https://www.linkedin.com/in/muhammadtanveerabbas) - [GitHub](https://github.com/muhammadTanveerAbbas)
 
 </div>
-
-
